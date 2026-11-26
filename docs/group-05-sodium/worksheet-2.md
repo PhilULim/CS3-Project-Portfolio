@@ -15,11 +15,11 @@ If you were going to create a program for this process, what things would the pr
 
 | No. | Object | Description |
 |:---:|---|---|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
+| 1 | |Customer | The person who orders food.
+| 2 | |Order | The order of the customer.
+| 3 | |Menu | The order of the customer.
+| 4 | |Canteen Staff | The staff who will prepare the food.
+| 5 | |Item | The food or drink that can be ordered.
 | 6 | | |
 | 7 | | |
 | 8 | | |
