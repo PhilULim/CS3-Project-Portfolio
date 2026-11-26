@@ -145,12 +145,8 @@ Determine how your identified classes are related to one another.
 
 | No. | Class 1 | Relationship | Class 2 | Why are they related? |
 |:---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
-| 4 | | | | |
-| 5 | | | | |
-| 6 | | | | |
+| 1   |Customer |  Composition |  Order   | The order is dependent on the customer, and is defined by the customer.|
+| 2   |Order    |  Aggregation |  Items   | The order contains items, often multiple. |
 
 ### Relationship Types
 
