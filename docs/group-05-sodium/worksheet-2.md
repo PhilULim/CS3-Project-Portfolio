@@ -101,35 +101,33 @@ To order food from the menu
 |---|---|
 |order_food(): |Creates the order of the customer |
 |get_customer_id(): |Returns the customer ID |
-| | |
-| | |
 
 ---
 
 ### Class No. 2
 
-**Class Name:** __________________________________
+**Class Name:** Order
 
 **Purpose:**  
-__________________________________________________
+To store the items the customer has ordered
 
 #### Attributes
 
 | Attribute | Description |
 |---|---|
-| | |
-| | |
-| | |
-| | |
+|Items : list|The items the customer has ordered|
+|Order_ID : str |The ID of the order, helps in queuing the orders |
+|Total_price : float|The total price of all the items in the order|
 
 #### Methods
 
 | Method Name | What does it do? |
 |---|---|
-| | |
-| | |
-| | |
-| | |
+|add_item(item):|Adds items to the items list |
+|remove_item(item):|Removes items from the items list|
+|finish_order():|Removes the order from the queue|
+|get_order_id():|Returns the order ID|
+|get_total_price():|Returns the total price|
 
 ---
 
