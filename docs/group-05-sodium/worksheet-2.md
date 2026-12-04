@@ -92,16 +92,15 @@ To order food from the menu
 |---|---|
 |Name : str |Name of customer |
 |Order : class |Order of customer (Has-a relationship)|
-|Customer_ID: str |The ID of the customer, matches with the Order_ID
- |
-| | |
+|Customer_ID: str |The ID of the customer, matches with the Order_ID|
+
 
 #### Methods
 
 | Method Name | What does it do? |
 |---|---|
-| | |
-| | |
+|order_food(): |Creates the order of the customer |
+|get_customer_id(): |Returns the customer ID |
 | | |
 | | |
 
