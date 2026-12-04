@@ -133,6 +133,29 @@ __________________________________________________
 
 ---
 
+### Class No. 3
+
+**Class Name:** Item
+
+**Purpose:**  
+The item that will be ordered (ex: chicken, milktea)
+
+#### Attributes
+
+| Attribute | Description |
+|Name : str|Name of the item|
+|Price : float|The price of the item|
+|Inventory :int|How many of the item is available; if zero, item is unavailable to order|
+
+#### Methods
+
+| Method Name | What does it do? |
+|get_name():|Returns the item name|
+|get_price():|Returns the item price|
+|check_stock():|Returns the availability of the item (True or False)|
+
+---
+
 **Additional Classes:** Add another copy of the Class Analysis section for each additional class you identify.
 
 **Reminder:** Keep your project simple. Avoid creating unnecessary classes.
