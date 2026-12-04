@@ -41,3 +41,5 @@ Your diagram should include:
 Explain briefly how your classes work together in your proposed system.
 The Customer class handles the customer and their information, while the order class keeps track
 of what they ordered and how much they will pay. The item class stores details about the food like its name, price and availability so all the three class work together to make ordering food in the canteen easier and more organized.
+
+So, The customer class inputs their name, id, position in line, and order to the kiosk. The item class shows the items available, the amount of stock left, and their price. The workers are also able to check the availability of the item. The order class stores what the customer orders in a list, puts an id on the order, and calculates the total price. The customer is also able to remove orders from the list just in case they change their mind. Once the order has been made, the order identification will be called out and once the food has been taken, they are able to use the finish_order(): method to remove the order from the queue.
