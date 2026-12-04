@@ -135,24 +135,26 @@ __________________________________________________
 
 ### Class No. 3
 
-**Class Name:** Item
+**Class Name:** Item__________________________________
 
 **Purpose:**  
-The item that will be ordered (ex: chicken, milktea)
+The item that will be ordered (ex: chicken, milktea)__________________________________________________
 
 #### Attributes
 
 | Attribute | Description |
-|Name : str|Name of the item|
-|Price : float|The price of the item|
-|Inventory :int|How many of the item is available; if zero, item is unavailable to order|
+|---|---|
+|Name : str |Name of the item |
+|Price : float |The price of the item |
+|Inventory :int |How many of the item is available; if zero, item is unavailable to order |
 
 #### Methods
 
 | Method Name | What does it do? |
-|get_name():|Returns the item name|
-|get_price():|Returns the item price|
-|check_stock():|Returns the availability of the item (True or False)|
+|---|---|
+|get_name(): |Returns the item name |
+|get_price(): |Returns the item price |
+|check_stock(): |Returns the availability of the item (True or False) |
 
 ---
 
