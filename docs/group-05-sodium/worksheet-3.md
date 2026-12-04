@@ -29,11 +29,10 @@ Your diagram should include:
 
 #### B. Explain Your Relationships
 
-| Relationship | Explanation |
-|---|---|
-|  |  |
-|  |  |
-|  |  |
+| Relationship |                Explanation                |
+|      ---     |                    ---                    |
+|  Aggregation | The order class contains items of item class, often multiple. |
+|  Composition | The order class is dependent on the customers class, and is defined by the customer.
 
 #### C. Overall Design Explanation
 
