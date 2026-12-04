@@ -23,9 +23,9 @@ Your diagram should include:
 
 | Class | What does it represent? | Why is it needed? |
 |---|---|---|
-|  |  |  |
-|  |  |  |
-|  |  |  |
+|Customer  |The customer ordering food off the canteen menu.  |It tracks who exactly is placing the order using their name and ID, and connects them directly to their order.  |
+|Order  |The order placed by the customer.  |It keeps track of all the items the customer has ordered, calculates the total price of the items, and uses the order ID to help keep the orders in line.  |
+|Item  |The item that can be ordered and served.  |It stores the item’s name, price, and availability or stock count so the system knows how much each item costs and whether it can still be ordered or is available.  |
 
 #### B. Explain Your Relationships
 
