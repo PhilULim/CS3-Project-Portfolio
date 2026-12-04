@@ -37,3 +37,5 @@ Your diagram should include:
 #### C. Overall Design Explanation
 
 Explain briefly how your classes work together in your proposed system.
+The Customer class handles the customer and their information, while the order class keeps track
+of what they ordered and how much they will pay. The item class stores details about the food like its name, price and availability so all the three class work together to make ordering food in the canteen easier and more organized.
