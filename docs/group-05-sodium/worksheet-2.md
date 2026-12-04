@@ -81,18 +81,20 @@ Analyze the attributes and methods of each identified class.
 
 ### Class No. 1
 
-**Class Name:** __________________________________
+**Class Name:** Customer
 
 **Purpose:**  
-__________________________________________________
+To order food from the menu
 
 #### Attributes
 
 | Attribute | Description |
 |---|---|
-| | |
-| | |
-| | |
+|Name : str |Name of customer |
+|Order : class |Order of customer (Has-a relationship)
+ |
+|Customer_ID : str |The ID of the customer, matches with the Order_ID
+ |
 | | |
 
 #### Methods
