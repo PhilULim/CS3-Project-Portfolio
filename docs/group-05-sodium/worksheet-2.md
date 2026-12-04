@@ -135,10 +135,10 @@ __________________________________________________
 
 ### Class No. 3
 
-**Class Name:** Item__________________________________
+**Class Name:** Item
 
 **Purpose:**  
-The item that will be ordered (ex: chicken, milktea)__________________________________________________
+The item that will be ordered (ex: chicken, milktea)
 
 #### Attributes
 
