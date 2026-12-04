@@ -48,10 +48,10 @@ Determine how your identified objects interact with one another.
 
 | No. | Object 1 | Interacts | Object 2 |
 |:---:|---|---|---|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+| 1 |customer |creates |order |
+| 2 |canteen staff |uploads |menu |
+| 3 |item |is added to |order |
+| 4 |canteen staff|views |order | 
 | 5 | | | |
 | 6 | | | |
 | 7 | | | |
