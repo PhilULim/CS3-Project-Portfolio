@@ -15,7 +15,7 @@ Your diagram should include:
 - Appropriate UML notation
 - Multiplicity/cardinality, where appropriate
 
-<img width="891" height="667" alt="image" src="https://github.com/user-attachments/assets/d247caf4-accb-4781-a5a2-99137288f32a" />
+<img width="1323" height="337" alt="image" src="https://github.com/user-attachments/assets/3cf5de6b-1ce8-4506-bb5d-bba417d017cc" />
 
 ---
 
