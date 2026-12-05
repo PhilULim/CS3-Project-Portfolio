@@ -67,7 +67,7 @@ Not every object needs to become a class. Choose only the objects that are impor
 
 | No. | Class | What does it represent? |
 |:---:|---|---|
-| 1 | Customer | The student ordering |
+| 1 | Customer | The student ordering an item |
 | 2 | Order | The order of the student |
 | 3 | Item | The food item that can be ordered and served |
 | 4 | | |
